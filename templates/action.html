@@ -1,0 +1,1 @@
+<form class="inline" method="post" action="{{url_for('update',kind=kind,id=record.id)}}" onsubmit="return this.status.value!=='Delete'||confirm('Permanently delete this record?')"><input type="hidden" name="csrf" value="{{csrf}}"><select name="status">{% for s in choices %}<option>{{s}}</option>{% endfor %}</select><button class="btn">Save</button></form>
